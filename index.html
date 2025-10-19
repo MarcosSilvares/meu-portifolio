@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mim">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre-mim">
+            <h1>Sobre Mim</h1>
+            <p>Olá! Me chamo Marcos, sou estudante de Tecnologia em Banco de Dados e profissional focado na área de dados.</p>
+            <p>Atualmente atuo na área de controladoria da JFI Silvicultura.</p>
+            <p>Tenho habilidades em SQL (MySQL, SQL Server), ETL/ELT e manipulação de bancos de dados relacionais e não relacionais.</p>
+            <p>Sou entusiasta de tecnologia e inovação, e estou sempre em busca de aprendizado. Sou um profissional preparado para contribuir com soluções eficazes, agregar valor às equipes e crescer junto com os desafios.</p>
+        </section>
+
+        <section id="formacao">
+            <h2>Formação Educacional e Idiomas</h2>
+            <p><strong>Graduação:</strong> Técnologia em Banco de dados - Uninter (2025 - 2027)</p>
+            <p><strong>Cursos Complementares:</strong> Formação em Dados - Escola DNC</p>
+            <p><strong>Idiomas:</strong> Inglês - Intermediário</p>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfólio</h2>
+            <p>Aqui estão alguns projetos que desenvolvi:</p>
+            <ul>
+                <li><a href="https://github.com/MarcosSilvares/data_Preparation" target="_blank">Preparando um dataset para modelagem de dados</a>: Análise RFM com Python para Segmentação de Clientes Desenvolvimento de um script em Python e Pandas para processar dados transacionais de e-commerce, calculando os indicadores de Recência, Frequência e Ticket Médio (RFM) para segmentação de clientes.</li>
+                <li><a href="https://github.com/MarcosSilvares/regressao_Marketing" target="_blank">Modelo de Regressão Linear para Marketing</a>: Modelo de Previsão de Vendas e Otimização de Mídia (Marketing Mix Model) Projeto de Data Science que utiliza Regressão Linear Múltipla para analisar o impacto de investimentos em publicidade (Youtube, Facebook, Newspaper) nas vendas. O modelo identifica o ROI de cada canal e permite prever o retorno de vendas com base em diferentes cenários de investimento.</li>
+            </ul>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Entre em contato comigo através do formulário abaixo.</p>
+            
+            <form id="form-contato">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Marcos Silvares - 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
